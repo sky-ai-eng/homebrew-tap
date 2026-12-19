@@ -5,20 +5,20 @@
 class Triagefactory < Formula
   desc "Local-first AI triage for engineering backlogs — single Go binary"
   homepage "https://triagefactory.com"
-  version "0.23.1"
+  version "0.24.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sky-ai-eng/triage-factory/releases/download/v0.23.1/triagefactory_0.23.1_darwin_amd64.tar.gz"
-      sha256 "d8b40bee644f89b19be85abbf11d0ee75c2b3afe99ed02698cb3020b690287b1"
+      url "https://github.com/sky-ai-eng/triage-factory/releases/download/v0.24.0/triagefactory_0.24.0_darwin_amd64.tar.gz"
+      sha256 "71021f79934f407152d17b46f5ee5d260879dc859e4b0ee2699da5c2835c6be0"
 
       define_method(:install) do
         bin.install "triagefactory"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sky-ai-eng/triage-factory/releases/download/v0.23.1/triagefactory_0.23.1_darwin_arm64.tar.gz"
-      sha256 "9b69ef557d510cefa880823a063da25b6f8a55208f75785f6b29465cf1240dc5"
+      url "https://github.com/sky-ai-eng/triage-factory/releases/download/v0.24.0/triagefactory_0.24.0_darwin_arm64.tar.gz"
+      sha256 "db347dab6d40c91ea431372ca18263399db30a291a7a406d65808c3812e21ad7"
 
       define_method(:install) do
         bin.install "triagefactory"
@@ -28,15 +28,15 @@ class Triagefactory < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sky-ai-eng/triage-factory/releases/download/v0.23.1/triagefactory_0.23.1_linux_amd64.tar.gz"
-      sha256 "304e1dff586eb4e19ef4d27a4fa6da15add959099b2e8fa6926f7182839f7589"
+      url "https://github.com/sky-ai-eng/triage-factory/releases/download/v0.24.0/triagefactory_0.24.0_linux_amd64.tar.gz"
+      sha256 "f4ad15faabf0524495adf33b5d2b4035b87f38c1afd2217d4f6e39254c05e1c0"
       define_method(:install) do
         bin.install "triagefactory"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sky-ai-eng/triage-factory/releases/download/v0.23.1/triagefactory_0.23.1_linux_arm64.tar.gz"
-      sha256 "8d7d1df2fa1c646430f623df3bc5d7d8a4311a70bade945a38fa5bc35ba9ac4b"
+      url "https://github.com/sky-ai-eng/triage-factory/releases/download/v0.24.0/triagefactory_0.24.0_linux_arm64.tar.gz"
+      sha256 "0057fed8c75f99ffaf3d1f7ddb5431ae16d4b8f0c823a38558c46445d5fdb865"
       define_method(:install) do
         bin.install "triagefactory"
       end
